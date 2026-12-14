@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1031804189945",
+    "project_id": "homeoasis-6aa86",
+    "storage_bucket": "homeoasis-6aa86.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031804189945:android:1a68c7b5a6ccc12258f628",
+        "android_client_info": {
+          "package_name": "com.company.HomeOasis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWS1HE3doPdBNLFTmNvskvBXxO9Nu-bgY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
